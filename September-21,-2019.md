@@ -2,7 +2,7 @@
 
 This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join. Here is the info:
 * Time: 8:30pm to 9:30pm India Standard Time (GMT+5:30)
-* Zoom link: https://zoom.us/j/3699233820
+* Zoom link: https://zoom.us/j/196934270
 
 * IRC:not at
   * Join the #Tayati chat room via [Freenode Web IRC](http://webchat.freenode.net/) (enter a unique nick)
