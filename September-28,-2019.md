@@ -15,6 +15,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 4. Vinay
 5. Rakesh
 6. Deepak Ahirwar
+7. Aravind Dikshatar
+etc..
 ## Agenda
 
 1. Islandora 8 Update
