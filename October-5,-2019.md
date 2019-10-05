@@ -9,7 +9,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Join the #Tayati chat room via [Freenode Web IRC](http://webchat.freenode.net/) (enter a unique nick)
   * Or point your IRC client to #Tayati on irc.freenode.net
 
-## Invited 
+## Attendees
 1. Prahalad (Host)
 2. Meghashyam
 3. Prashanth
