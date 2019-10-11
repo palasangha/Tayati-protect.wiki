@@ -1,0 +1,47 @@
+## Time/Place
+
+This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join. Here is the info:
+* Time: 8:30pm to 9:30pm India Standard Time (GMT+5:30)
+* Zoom link: https://zoom.us/j/3699233820
+
+
+* IRC:not at
+  * Join the #Tayati chat room via [Freenode Web IRC](http://webchat.freenode.net/) (enter a unique nick)
+  * Or point your IRC client to #Tayati on irc.freenode.net
+
+## Attendees
+1. Prahalad (Host)
+2. Meghashyam
+3. Prashanth
+4. Vinay
+5. Rakesh
+6. Deepak Ahirwar
+7. Aravind Dikshatar
+8. Swapnil
+9. Jagdish Mayankar
+10. Ashish 
+11. Pawan Gudla
+12. Venkata Charan
+13. Rahul Gudla
+14. Udaya Kiran
+15. Ankur 
+16. kishore
+17. Bhupathy Subramanyam
+18. Sanjiv gandhi
+19. Nainish
+20. Vikas mankala
+21. Abhishek 
+22. Rajasekharan S
+23. Maheswar Reddy 
+etc..
+
+## Agenda
+Objective of meeting,
+1. To brief what is Pala, how it works and how it will benefit centers.
+2. To get ideas from volunteers to improve project (referring ideas, technologies, volunteers)
+3. Islandora 8 Update
+4. Conservation space 
+5. Archives Space
+6. ... (feel free to add agenda items)
+
+## Minutes
