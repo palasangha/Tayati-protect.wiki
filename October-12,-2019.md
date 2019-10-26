@@ -10,7 +10,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #Tayati on irc.freenode.net
 
 ## Attendees
-1. Prashanth(Host)
+1. Bhupathy Subramanyam(Host)
 2. Meghashyam
 3. Prahalad
 4. Vinay
@@ -26,7 +26,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 14. Udaya Kiran
 15. Ankur 
 16. kishore
-17. Bhupathy Subramanyam
+17. Prashanth
 18. Sanjiv gandhi
 19. Nainish
 20. Vikas mankala
