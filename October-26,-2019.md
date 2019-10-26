@@ -10,9 +10,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #Tayati on irc.freenode.net
 
 ## Attendees
-1. Prashanth(Host)
+1. Prahalad(Host)
 2. Meghashyam
-3. Prahalad
+3. Prashanth
 4. Vinay
 5. Rakesh
 6. Deepak Ahirwar
