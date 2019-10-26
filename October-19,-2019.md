@@ -10,7 +10,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #Tayati on irc.freenode.net
 
 ## Attendees
-1. Prashanth(Host)
+1. Maheswar Reddy(Host)
 2. Meghashyam
 3. Prahalad
 4. Vinay
@@ -32,7 +32,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 20. Vikas mankala
 21. Abhishek 
 22. Rajasekharan S
-23. Maheswar Reddy 
+23. Prashanth
 24. Premkumar 
 25. Abhishek pandey
 etc..
