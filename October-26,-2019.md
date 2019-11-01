@@ -48,3 +48,40 @@ Objective of meeting,
 ... (feel free to add agenda items)
 
 ## Minutes
+Meeting time hours: 8:30pm to 9:40pm.  
+
+Meeting took place through Jitsi and members participated from different locations of India. The meeting was a purposeful in structuring pala platform (how to work, tools required, immediate actions required).
+
+Total number of participants in the meeting is 9.
+
+Participant Names:
+1.	Prasanth
+2.	Vinay Ramdas
+3.	Bhupathy
+4.	Aravind Dhikshithar
+5.	Jagdish Mayekar
+6.	Ankur
+7.	Deepak
+8.	Abhishek Pandey
+9.      Meghashyam
+
+The meeting started with Vinay Introducing about Dipi project to attended participants. Then Deepak introduced himself with team and shared his skills. Followed by open discussion, Team decided 
+1.	To have documentation for DIPI system so that new comers can contribute. 
+2.	Walk through session on DIPI system to volunteers. 
+3.	To list all the tasks- project wise and module wise.  
+4.	To have system to allocate tasks, to know who working on what.
+5.	Keep agenda clear for next weeks and stick to that agenda meeting.
+
+Meeting Outcome:
+
+1.	Aravind Dhikshithar will work on updating languages in course application page in Dhamma.org for different centers.
+2.	Vinay & Ankur will do documentation & listing tasks for DIPI system, Dana Dipi System.
+3.	Bhupathy will work on project management tool Taiga to list existing tasks. 
+4.	Abhishek Pandey will do research on image, Audio, Video, documents classification using AI & Machine learning.  
+5.	Bhupathy will update minutes of meeting.
+6.	Prashanth will come up with immediate tasks of project that need to work on. 
+7.      Meghashyam will continue work on conservation Space.
+
+The next Meeting date will be on next Saturday (02 Nov 19) 8:30pm to 9:30pm.
+
+May all beings be Happy.
