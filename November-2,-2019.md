@@ -4,11 +4,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Time: 8:30pm to 9:30pm India Standard Time (GMT+5:30)
 * jit.si link: https://meet.jit.si/pala
 
-
 ## Pala Platform Communication Channels:
 
 1. Git Hub: https://github.com/orgs/palasangha .
-
 Developers platform to discover, share, and build better software. From open source projects
 
 2. Taiga: [Project Mangement System] https://tree.taiga.io/project/paladhamma-dhammacommunity
@@ -20,6 +18,21 @@ Developers platform to discover, share, and build better software. From open sou
 5. Google Groups: Team Communication https://groups.google.com/forum/#!forum/palasangha
 
 6. Whatsapp Group: chat.whatsapp.com/Gr2CUHTQRLC96sBV9kR4oO
+
+
+## Agenda
+Objective of meeting,
+1. Short brief on Islandora 8 featues, work done and What is its use. (5 mins + 2 mins QA + Contributors signup) (Prashanth & Maheswar reddy)
+2. DIPI System, Walk through how to work on it, Tasks to work on. (10 mins + 2 mins QA + Contributors signup) (Ankur, Vinay & Prahalad)
+3. Image, Video, Audio and text analysis (Abhishek Pandey) ( 5 mins+ 2 mins QA)
+4. Archive space features, why it is required and how it will be beneficial. ( 3 Mins + 2 mins QA + Suggestions + Contributors signup) (Prashanth)
+5. Conservation space features, why it is required and how it will be beneficial.( 5 Mins + 2 mins QA + Suggestions + Contributors signup) (Meghashyam)
+6. Other projects (Daily Dhamma App, Android etc...) ( 5 mins)  (Prashanth)
+7. Dana DIPI System, Walk through how to work on it, Tasks to work on. (5 mins + 2 mins QA + Contributors signup) (Ankur & vinay)
+8. Brief about existing communication channels which is for what, Limitations and Q/A (5 Mins) (Bhupathy & prashanth)
+9. closing discussion (Q/A, Suggestions) 
+10. Next week action Plan and who is going to work on what (5 Mins) 
+... (feel free to add agenda items)
 
 ## Attendees
 1. Prahalad(Host)
@@ -48,18 +61,5 @@ Developers platform to discover, share, and build better software. From open sou
 24. Premkumar 
 25. Abhishek pandey
 etc..
-
-## Agenda
-Objective of meeting,
-1. Short brief on Islandora 8 featues, work done and What is its use. (10 mins + 2 mins QA + Contributors signup)
-2. DIPI System, Walk through how to work on it, Tasks to work on. (10 mins + 2 mins QA + Contributors signup)
-3. Archive space features, why it is required and how it will be beneficial. ( 5 Mins + 2 mins QA + Suggestions + Contributors signup)
-4. Conservation space features, why it is required and how it will be beneficial.( 5 Mins + 2 mins QA + Suggestions + Contributors signup)
-5. Other projects (Daily Dhamma App, Android etc...) ( 5 mins) 
-6. Dana DIPI System, Walk through how to work on it, Tasks to work on. (5 mins + 2 mins QA + Contributors signup)
-7. Brief about existing communication channels which is for what, Limitations and Q/A (5 Mins) 
-8. Next week action Plan and who is going to work on what (5 Mins)
-... (feel free to add agenda items)
-
 
 ## Minutes
