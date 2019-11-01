@@ -6,7 +6,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Pala Platform Communication Channels:
 
-1. Git Hub: https://github.com/orgs/palasangha .
+1. Git Hub: https://github.com/palasangha/Tayati-protect/wiki/ .
 Developers platform to discover, share, and build better software. From open source projects
 
 2. Taiga: [Project Mangement System] https://tree.taiga.io/project/paladhamma-dhammacommunity
