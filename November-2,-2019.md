@@ -89,7 +89,7 @@ The meeting started with Prashanthji Introducing about Islandoro, Archives space
 3.	Ashish Khurange is working on Daily Dhamma App
 4.	Prahalad has suggestions for DIPI. Started working on that direction. 
 
-####Meeting Outcome:
+#### Meeting Outcome:
 
 1.	Deepak will contribute in DIPI Project and work with Ankur. 
 
