@@ -38,7 +38,7 @@ Objective of meeting,
 1. Prahalad(Host)
 2. Meghashyam
 3. Prashanth
-4. 
+4. Vinay
 5. Rakesh
 6. Deepak Ahirwar
 7. Aravind Dikshatar
@@ -50,7 +50,7 @@ Objective of meeting,
 13. Rahul Gudla
 14. Udaya Kiran
 15. Ankur 
-16. 
+16. kishore
 17. Bhupathy Subramanyam
 18. Sanjiv gandhi
 19. Nainish
@@ -60,6 +60,7 @@ Objective of meeting,
 23. Maheswar Reddy 
 24. Premkumar 
 25. Abhishek pandey
+26. Deepak
 etc..
 
 ## Minutes
