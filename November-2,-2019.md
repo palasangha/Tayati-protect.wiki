@@ -63,3 +63,35 @@ Objective of meeting,
 etc..
 
 ## Minutes
+
+Meeting took place through Jitsi and members participated from different locations of India. The meeting was a purposeful in structuring Pala platform (how to work, tools required, immediate actions required).
+
+Total number of participants in the meeting is 8.
+#### Participant Names:
+1.	Prasanth
+2.	Maheshwar Reddy
+3.	Bhupathy
+4.	Aravind Dhikshithar 
+5.	Jagdish Mayekar
+6.	Ankur
+7.	Deepak
+8.	Meghashyam
+
+The meeting started with Prashanthji Introducing about Islandoro, Archives space softwres. Then Ankur described about DIPI and Dana Pipi projects. Meghashyam explained about work done in Conservation space. Bhupathy explained about communication channels Taiga, Github. 
+
+#### Requirements in front,
+1.	Need more volunteers and developers.
+2.	Developers for DIPI system
+3.	Listing all projects in module wise, charatcors and types of volunteers needed on that particular project.
+#### Note:
+1.	Each project team can interact with in them any time, No need to wait for Saturday meeting to clarify doubts.
+2.	Islandora Installed server details: http://103.57.141.91:8000/ 
+3.	Ashish Khurange is working on Daily Dhamma App
+4.	Prahalad has suggestions for DIPI. Started working on that direction. 
+
+####Meeting Outcome:
+
+1.	Deepak will contribute in DIPI Project and work with Ankur. 
+
+The next Meeting date will be on next Saturday (09 Nov 19) 8:30pm to 9:30pm.
+May all beings be Happy.
