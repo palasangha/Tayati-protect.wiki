@@ -15,3 +15,6 @@ Developers platform to discover, share, and build better software. From open sou
 5. Google Groups: Team Communication https://groups.google.com/forum/#!forum/palasangha
 
 6. Whatsapp Group: chat.whatsapp.com/Gr2CUHTQRLC96sBV9kR4oO
+dipi
+beta.vipassana.co
+ID - registrar Pass - behappy
